@@ -1,0 +1,6 @@
+﻿node_modules/
+codigo_fuente/frontend/node_modules/
+codigo_fuente/backend/node_modules/
+*.zip
+.DS_Store
+Thumbs.db

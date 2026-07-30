@@ -1,0 +1,21 @@
+{
+  "usuarios": [],
+  "clientes": [
+    {
+      "id": 1,
+      "nombre": "Ana Gomez",
+      "correo": "ana.gomez@example.com",
+      "telefono": "3001112233",
+      "direccion": "Bogota, Colombia",
+      "estado": "activo"
+    },
+    {
+      "id": 2,
+      "nombre": "Carlos Perez",
+      "correo": "carlos.perez@example.com",
+      "telefono": "3012223344",
+      "direccion": "Medellin, Colombia",
+      "estado": "activo"
+    }
+  ]
+}

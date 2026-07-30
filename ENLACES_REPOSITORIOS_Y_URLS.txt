@@ -1,0 +1,29 @@
+﻿EVIDENCIA GA8-220501096-AA1-EV02
+MÓDULOS INTEGRADOS
+
+Aprendiz:
+Brayan Nicolás Cortes Vanegas
+
+Repositorio del frontend:
+https://github.com/Badromance115/Brayan_Cortes_AA4_EV03
+
+Repositorio del backend:
+https://github.com/Badromance115/Brayan_Cortes_AA5_EV03
+
+Repositorio de la evidencia EV02:
+https://github.com/Badromance115/Brayan_Cortes_AA1_EV02
+
+URL local del frontend:
+http://localhost:5173
+
+URL local del backend:
+http://localhost:3000
+
+Endpoint de estado:
+http://localhost:3000/api/status
+
+Endpoint de clientes:
+http://localhost:3000/api/clientes
+
+Nota:
+Las direcciones localhost funcionan mientras los módulos frontend y backend se encuentren ejecutándose en el equipo. Actualmente no se informa una URL pública porque el proyecto no se encuentra desplegado en un servidor externo.

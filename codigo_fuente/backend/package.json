@@ -1,0 +1,30 @@
+{
+  "name": "brayan-cortes-aa5-ev03-api-proyecto",
+  "version": "1.0.0",
+  "description": "GA7-220501096-AA5-EV03 - Diseño y desarrollo de servicios web para proyecto formativo",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test:api": "node scripts/test-api.js"
+  },
+  "keywords": [
+    "sena",
+    "api",
+    "rest",
+    "express",
+    "servicios-web",
+    "aa5-ev03"
+  ],
+  "author": "Brayan Nicolas Cortes Vanegas",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

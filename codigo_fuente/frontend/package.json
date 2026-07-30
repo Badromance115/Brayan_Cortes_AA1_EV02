@@ -1,0 +1,19 @@
+{
+  "name": "brayan-cortes-aa4-ev03",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Evidencia GA7-220501096-AA4-EV03 - Componente frontend del proyecto formativo con React JS.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {}
+}

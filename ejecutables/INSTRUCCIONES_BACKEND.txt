@@ -1,0 +1,25 @@
+﻿INSTRUCCIONES DE EJECUCIÓN DEL BACKEND
+
+Evidencia:
+GA8-220501096-AA1-EV01 - Módulos integrados
+
+Tecnologías:
+Node.js
+Express
+JavaScript
+Archivo JSON para almacenamiento
+
+Pasos para ejecutar:
+
+1. Abrir PowerShell.
+2. Entrar a la carpeta codigo_fuente\backend.
+3. Ejecutar: npm install
+4. Ejecutar: npm run dev
+5. Abrir en el navegador:
+   http://localhost:3000/api/status
+
+URL del servidor:
+http://localhost:3000
+
+Endpoint de verificación:
+http://localhost:3000/api/status
